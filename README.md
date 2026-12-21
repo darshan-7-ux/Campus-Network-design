@@ -22,8 +22,8 @@ The latest phase adds:
 
 Files:
 
-- "Phase 3 Documentation" (Phase3.md)
-- "Phase 3 Packet Tracer File" (Campus-Network-Phase3.pkt)
+- [Phase 3 Documentation](Phase3.md)
+- [Phase 3 Packet Tracer File](Campus-Network-Phase3.pkt)
 
 ---
 
@@ -37,8 +37,8 @@ Status: Complete
 
 Files:
 
-- "Phase 2 Documentation" (Phase2.md)
-- "Phase 2 Packet Tracer File" (phase2-campus-network.pkt)
+- [Phase 2 Documentation](Phase2.md)
+- [Phase 2 Packet Tracer File](phase2-campus-network.pkt)
 
 ---
 
@@ -53,8 +53,8 @@ Status: Complete
 
 Files:
 
-- "Phase 1 Documentation" (project-overview.md)
-- "Phase 1 Packet Tracer File" (phase1_project.pkt)
+- [Phase 1 Documentation](project-overview.md)
+- [Phase 1 Packet Tracer File](phase1_project.pkt)
 
 ---
 
@@ -72,7 +72,7 @@ Files:
 
 📸 Screenshots
 
-Refer to the ""screenshots"" (screenshots/) folder for configuration screenshots and connectivity test results from the project phases.
+Refer to the [screenshots](screenshots/) folder for configuration screenshots and connectivity test results from the project phases.
 
 🎯 Project Objective
 
