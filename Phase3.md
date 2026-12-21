@@ -201,7 +201,7 @@ SSH was tested successfully from a campus PC, including access to routers on oth
 
 ### SSH Remote Login
 
-![SSH Remote Login](screenshots/phase3-ssh-remote-login.pngphase3-ssh-remote-login.png)
+![SSH Remote Login](screenshots/phase3-ssh-remote-login.png)
 
 ---
 
