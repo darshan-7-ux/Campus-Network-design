@@ -53,7 +53,7 @@ Status: Complete
 
 Files:
 
-- [Phase 1 Documentation](project-overview.md)
+- [Phase 1 Documentation](Phase1-Campus-Network.md)
 - [Phase 1 Packet Tracer File](phase1_project.pkt)
 
 ---
