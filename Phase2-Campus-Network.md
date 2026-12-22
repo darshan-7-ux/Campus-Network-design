@@ -60,6 +60,12 @@ Building 1 has four floors with separate user networks.
 | 1st Floor | 14.0.0.0/8 | 192.168.30.0/24 |
 | Ground Floor | 16.0.0.0/8 and 17.0.0.0/8 | 192.168.40.0/24 |
 
+![Building 1 Floor 1 Server Access](screenshots/phase2-b1-floor1-server-access.png)
+
+![Building 1 Floor 2 Server Access](screenshots/phase2-b1-floor2-server-access.png)
+
+![Building 1 Floor 3 Server Access](screenshots/phase2-b1-floor3-server-access.png)
+
 ### Team Leader Access
 
 Team leaders can access these server networks:
@@ -80,6 +86,8 @@ Team leaders can access these server networks:
 
 Extended IP ACL **120** contains ICMP permit entries that allow specified user networks to send ICMP traffic to their authorized server networks and it is configured on the Building 1 ground-floor router (**R4**).
 
+![Building 1 ACL 120](screenshots/phase2-building1-acl120.png)
+
 ---
 
 ## Building 2 Access Control
@@ -92,6 +100,8 @@ Building 2 also has four floors with separate user networks.
 | 2nd Floor | 21.0.0.0/8 | 192.168.60.0/24 |
 | 1st Floor | 22.0.0.0/8 and 23.0.0.0/8 | 192.168.70.0/24 |
 | Ground Floor | 24.0.0.0/8 and 25.0.0.0/8 | 192.168.80.0/24 |
+
+![Building 2 Floor 3 Server Access](screenshots/phase2-b2-floor3-server-access.png)
 
 ### Team Leader Access
 
@@ -111,6 +121,8 @@ Team leaders can access these server networks:
 ### ACL Configuration
 
 Extended IP ACL **121** contains ICMP permit entries that allow specified user networks to send ICMP traffic to their authorized server networks and it is configured on the Building 2 ground-floor router (**R8**). 
+
+![Building 2 ACL 121](screenshots/phase2-building2-acl121.png)
 
 ---
 
@@ -152,8 +164,9 @@ These results show that the tested user networks can reach their authorized serv
 
 ### Screenshots
 
+![PDU Connectivity Test](screenshots/phase1-pdu.png)
 
-![PDU test result]("C:\Users\Darshan\Cisco Packet Tracer 8.2.2\saves\campus network design\screenshots\pdu.png")
+
 ```
 
 ---
