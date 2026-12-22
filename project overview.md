@@ -27,6 +27,7 @@ This project designs a campus network where two buildings, a data centre, and an
 ---
 
 ## Phase 1: Network Structure and Design
+![Campus Network Structure and Design](screenshots/phase1-structure%20and%20design.png)
 
 ### Network Topology
 
@@ -48,6 +49,10 @@ This project designs a campus network where two buildings, a data centre, and an
 - Each VLAN has its own network and gateway.
 - Separate IP networks are used for router-to-router connections.
 - The Data Centre uses separate networks for its servers.
+- 
+- ![Sub-Interface IP Address Configuration](screenshots/phase1-ip%20address.png)
+- 
+- ![VLAN Configuration](screenshots/phase1-vlan.png)
 
 
 ### Routing Design
@@ -55,6 +60,7 @@ This project designs a campus network where two buildings, a data centre, and an
 - **OSPF** is configured for dynamic routing inside the campus network. This lets routers learn routes to other networks automatically, so nothing has to be entered by hand for each path.
 - The **central router** connects the campus buildings and provides a path toward the ISP.
 - A **default route** is configured to forward external traffic (anything not on the campus network) toward the ISP router.
+- ![OSPF Routing Configuration](screenshots/phase1-ospf.png)
 
 
 
@@ -63,6 +69,7 @@ This project designs a campus network where two buildings, a data centre, and an
 - OSPF (dynamic routing)
 - VLANs and IP addressing
 - Routers and switches
+- ![PDU Connectivity Test](screenshots/phase1-pdu.png)
 
 
 ---
